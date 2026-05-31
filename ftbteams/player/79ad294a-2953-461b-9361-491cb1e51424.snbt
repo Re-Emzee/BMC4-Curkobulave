@@ -1,0 +1,17 @@
+{
+	id: "79ad294a-2953-461b-9361-491cb1e51424"
+	type: "player"
+	player_name: "emzee"
+	ranks: {
+		79ad294a-2953-461b-9361-491cb1e51424: "owner"
+	}
+	properties: {
+		"ftbteams:display_name": "emzee"
+		"ftbteams:description": ""
+		"ftbteams:color": "#59FFAD"
+		"ftbteams:free_to_join": 0b
+		"ftbteams:max_msg_history_size": 1000
+	}
+	message_history: [ ]
+	extra: { }
+}

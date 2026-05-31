@@ -1,0 +1,17 @@
+{
+	id: "142a92b7-722b-44eb-8896-3096d07ddd87"
+	type: "player"
+	player_name: "secret_asianman"
+	ranks: {
+		142a92b7-722b-44eb-8896-3096d07ddd87: "owner"
+	}
+	properties: {
+		"ftbteams:display_name": "secret_asianman"
+		"ftbteams:description": ""
+		"ftbteams:color": "#59FFE7"
+		"ftbteams:free_to_join": 0b
+		"ftbteams:max_msg_history_size": 1000
+	}
+	message_history: [ ]
+	extra: { }
+}

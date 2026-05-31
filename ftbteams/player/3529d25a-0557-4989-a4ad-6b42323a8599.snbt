@@ -1,0 +1,17 @@
+{
+	id: "3529d25a-0557-4989-a4ad-6b42323a8599"
+	type: "player"
+	player_name: "Captainpancak457"
+	ranks: {
+		3529d25a-0557-4989-a4ad-6b42323a8599: "owner"
+	}
+	properties: {
+		"ftbteams:display_name": "Captainpancak457"
+		"ftbteams:description": ""
+		"ftbteams:color": "#59FFED"
+		"ftbteams:free_to_join": 0b
+		"ftbteams:max_msg_history_size": 1000
+	}
+	message_history: [ ]
+	extra: { }
+}
